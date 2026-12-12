@@ -49,9 +49,207 @@
    "m3": 13.136131022929742,
    "m6": 14.590639333136245,
    "y1": -0.2510610708334471
+  },
+  {
+   "name": "Nifty 50",
+   "m1": 2.6400660461967096,
+   "m3": 10.785918514751192,
+   "m6": 11.917138712351472,
+   "y1": 0.08977336569035987
+  },
+  {
+   "name": "Nifty 500",
+   "m1": 1.8837812719466163,
+   "m3": 5.950845122777859,
+   "m6": 9.553934192349335,
+   "y1": 2.872083173218809
+  },
+  {
+   "name": "Nifty Midcap 150",
+   "m1": 0.9684506780482272,
+   "m3": -0.135899001437767,
+   "m6": 4.986644764540649,
+   "y1": 4.218423486691103
+  },
+  {
+   "name": "Nifty Smallcap 250",
+   "m1": 1.6226405553386059,
+   "m3": -1.379233256451784,
+   "m6": 8.677978933706676,
+   "y1": 11.22662017606164
   }
  ],
  "sectors": [
+  {
+   "name": "Pharma",
+   "m1": 5.03189239812416,
+   "m3": 13.915250787716138,
+   "m6": 24.344889013224602,
+   "y1": 32.65967182318745,
+   "static": false,
+   "pe": 48.62,
+   "avg5": 33.73,
+   "avg10": 35.06,
+   "short5": false,
+   "short10": false,
+   "since10": "Dec 2016",
+   "vs5": 44.14,
+   "vs10": 38.66,
+   "zone": "EXPENSIVE vs 10Y"
+  },
+  {
+   "name": "Metals",
+   "m1": -8.946399033329033,
+   "m3": -10.437685830887633,
+   "m6": -8.570632028648618,
+   "y1": 13.396514023288542,
+   "static": false,
+   "pe": 13.77,
+   "avg5": 19.07,
+   "avg10": 15.75,
+   "short5": false,
+   "short10": false,
+   "since10": "Dec 2016",
+   "vs5": -27.79,
+   "vs10": -12.54,
+   "zone": "CHEAP vs 5Y"
+  },
+  {
+   "name": "Banks",
+   "m1": 6.185806120501902,
+   "m3": 14.03786310948114,
+   "m6": 16.992936336409812,
+   "y1": 9.02392085100705,
+   "static": false,
+   "pe": 14.27,
+   "avg5": 15.62,
+   "avg10": 22.01,
+   "short5": false,
+   "short10": false,
+   "since10": "Dec 2016",
+   "vs5": -8.64,
+   "vs10": -35.15,
+   "zone": "CHEAP vs 10Y"
+  },
+  {
+   "name": "Realty",
+   "m1": 5.883997986464551,
+   "m3": 11.555686505598107,
+   "m6": 27.335709961660037,
+   "y1": 8.400137425561137,
+   "static": false,
+   "pe": 39.76,
+   "avg5": 45.02,
+   "avg10": 48.99,
+   "short5": false,
+   "short10": false,
+   "since10": "Dec 2016",
+   "vs5": -11.68,
+   "vs10": -18.84,
+   "zone": "—"
+  },
+  {
+   "name": "Consumer Durable",
+   "m1": -0.8044342491773993,
+   "m3": -1.733640439271178,
+   "m6": 11.876143231338808,
+   "y1": 5.301085339650702,
+   "static": false,
+   "pe": 58.51,
+   "avg5": 64.47,
+   "avg10": 67.09,
+   "short5": false,
+   "short10": true,
+   "since10": "Jan 2020",
+   "vs5": -9.24,
+   "vs10": -12.79,
+   "zone": "—"
+  },
+  {
+   "name": "Financial Services",
+   "m1": 4.542644794204609,
+   "m3": 13.210401872744203,
+   "m6": 14.981114821882958,
+   "y1": 4.927635612929437,
+   "static": false,
+   "pe": 17.02,
+   "avg5": 17.51,
+   "avg10": 21.05,
+   "short5": false,
+   "short10": false,
+   "since10": "Dec 2016",
+   "vs5": -2.8,
+   "vs10": -19.16,
+   "zone": "—"
+  },
+  {
+   "name": "Auto",
+   "m1": 0.6207206038572055,
+   "m3": 5.1121609991026995,
+   "m6": 11.28329006779667,
+   "y1": 3.757456346480592,
+   "static": false,
+   "pe": 31.33,
+   "avg5": 29.19,
+   "avg10": 31.05,
+   "short5": false,
+   "short10": false,
+   "since10": "Dec 2016",
+   "vs5": 7.33,
+   "vs10": 0.89,
+   "zone": "—"
+  },
+  {
+   "name": "Oil & Gas",
+   "m1": -1.661419695137123,
+   "m3": 2.960592484227842,
+   "m6": 4.468833204998557,
+   "y1": -4.541986674126452,
+   "static": false,
+   "pe": 9.84,
+   "avg5": 10.83,
+   "avg10": 11.28,
+   "short5": false,
+   "short10": true,
+   "since10": "Jan 2020",
+   "vs5": -9.14,
+   "vs10": -12.77,
+   "zone": "—"
+  },
+  {
+   "name": "FMCG",
+   "m1": 4.157152529586083,
+   "m3": 9.09247287961601,
+   "m6": 1.2951910275381229,
+   "y1": -10.013612317178888,
+   "static": false,
+   "pe": 34.52,
+   "avg5": 41.74,
+   "avg10": 41.91,
+   "short5": false,
+   "short10": false,
+   "since10": "Dec 2016",
+   "vs5": -17.3,
+   "vs10": -17.64,
+   "zone": "—"
+  },
+  {
+   "name": "IT",
+   "m1": 5.870768773455204,
+   "m3": 18.222083916809282,
+   "m6": 22.898529887495055,
+   "y1": -10.25120088195921,
+   "static": false,
+   "pe": 20.87,
+   "avg5": 26.81,
+   "avg10": 24.95,
+   "short5": false,
+   "short10": false,
+   "since10": "Dec 2016",
+   "vs5": -22.16,
+   "vs10": -16.35,
+   "zone": "CHEAP vs 5Y"
+  },
   {
    "name": "Capital Goods",
    "m1": -0.66,
@@ -115,8 +313,8 @@
    3.329029175245646
   ],
   "worst": [
-   "Sensex",
-   3.329029175245646
+   "Nifty Midcap 150",
+   0.9684506780482272
   ]
  },
  "freshness": [
@@ -124,7 +322,7 @@
    "item": "Current P/E and P/B (Nifty 50, Midcap 150, Smallcap 250)",
    "status": "LIVE",
    "as_of": "11-Dec-2026",
-   "last_refreshed": "12 Dec 2026 13:52 IST"
+   "last_refreshed": "12 Dec 2026 22:34 IST"
   },
   {
    "item": "5-year and 10-year average P/E",
@@ -136,25 +334,25 @@
    "item": "vs-average % and Zone flag",
    "status": "MIXED",
    "as_of": "11-Dec-2026",
-   "last_refreshed": "12 Dec 2026 13:52 IST"
+   "last_refreshed": "12 Dec 2026 22:34 IST"
   },
   {
    "item": "1M / 3M / 6M / 1Y returns for 5 indices, plus auto observation",
    "status": "LIVE",
    "as_of": "11-Dec-2026",
-   "last_refreshed": "12 Dec 2026 13:52 IST"
+   "last_refreshed": "12 Dec 2026 22:34 IST"
   },
   {
    "item": "10 sectors: Metals, Pharma, Banks, Auto, Oil & Gas, Consumer Durable, Financial Services, Realty, FMCG, IT",
    "status": "LIVE",
-   "as_of": "n/a",
-   "last_refreshed": "12 Dec 2026 13:52 IST"
+   "as_of": "11-Dec-2026",
+   "last_refreshed": "12 Dec 2026 22:34 IST"
   },
   {
    "item": "Sector P/E now with 5Y and 10Y averages (10 NSE sectors)",
    "status": "LIVE",
-   "as_of": "n/a",
-   "last_refreshed": "12 Dec 2026 13:52 IST"
+   "as_of": "11-Dec-2026",
+   "last_refreshed": "12 Dec 2026 22:34 IST"
   },
   {
    "item": "Capital Goods, Consumer Discretionary, Utilities (returns and P/E)",
@@ -166,10 +364,10 @@
    "item": "8A: latest session net flows (FII, DII)",
    "status": "LIVE",
    "as_of": "11-Dec-2026",
-   "last_refreshed": "12 Dec 2026 13:52 IST"
+   "last_refreshed": "12 Dec 2026 22:34 IST"
   }
  ],
- "generated_at": "12 Dec 2026 13:52 IST",
- "generated_iso": "2026-12-12T13:52",
+ "generated_at": "12 Dec 2026 22:34 IST",
+ "generated_iso": "2026-12-12T22:34",
  "static_note": "Reference 5Y / 10Y average P/E values are fixed (Jan 2026) and do not update. Capital Goods, Consumer Discretionary and Utilities sector returns are also fixed (Jan 2026)."
 }
